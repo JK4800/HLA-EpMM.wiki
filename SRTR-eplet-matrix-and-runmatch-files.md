@@ -40,10 +40,10 @@ Updated out.runmatch files (replicates 1-10) also found on I2C2:
 
 Runmatch files have information pulled from the SRTR eplet matrix files, and they are formatted such that each eplet mismatch category (and corresponding mismatch counts) is extracted for each donor-recipient transplant pair when converted to the long format, similar to the runmatch files for amino acid positions. Transplant pairs are assigned hundreds of rows - one for each unique eplet MM category. 
 
-### FIBERS machine learning analyses:
+### FIBERS machine learning analyses
 - FIBERS to discover eplet mismatch bins that best stratify risk, both independently as eplet MM and in combination with single amino acid MM
 - Discovering single AAMM that increase risk after adjusting for eplet MM
 
-### Outcomes associations statistics:
+### Outcomes associations statistics
 - Associating single molecule eplet MM (high/intermediate/low risk) with outcomes 
 - Individual eplet MM associations and linear model associating eplet mismatch counts with outcomes (e.g. determine HR per 10 DR/DQ EpMM)
